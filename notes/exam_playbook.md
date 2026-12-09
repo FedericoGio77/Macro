@@ -50,7 +50,10 @@ For each part:
 4. Answer only what the question asks, but answer all of it (if it asks for money supply, give M^s).
 5. Graph parts: send the PNG (SendUserFile) **immediately after that part's calculations**, before writing the
    next part, so the user never has to scroll up. Then the short comment.
-6. **Keep it short (user's request, Dec 2026).** Calculations: only the necessary lines. Comments: 2–4 short lines
+6. Trims the user approved: plug trivial pieces (X, IM/ε) straight into the equilibrium equation
+   instead of separate lines; for a follow-up part on the same economy write the new IS directly
+   (Y = 2·(1700 − 2000i)). Never skip: equation with numbers, collect-Y/multiplier step, results.
+7. **Keep it short (user's request, Dec 2026).** Calculations: only the necessary lines. Comments: 2–4 short lines
    or bullets with only what matters most (what shifts, why, result). No long paragraphs, no extra theory,
    no "checks" unless asked.
 
