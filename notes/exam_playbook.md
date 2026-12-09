@@ -24,7 +24,8 @@ When to write a comment (decided only by the wording of the question):
 - "draw / show graphically" alone → graph with labelled points, no explanation.
 - "discuss / explain / comment / why / intuition / economic logic / adjustment process / what happens / does X hold"
   → 2–4 short lines: what shifts → why (causal chain) → result (+ what the CB does, if relevant).
-  Each line at most ONE short sentence (~15 words): only the key fact + number. No side remarks.
+  Length: "short-to-medium", 3–4 lines, each one sentence (~20–25 words): key fact + why + number.
+  Name the concept in a few words (e.g. "supply shock") but no side paragraphs.
   Style chosen by the user: MIXED, i.e. short English sentences with arrows only in the key chain,
   e.g. "The real appreciation (ε ↑) makes domestic goods more expensive: X ↓, IM ↑, so Y falls from 2000 to 1928.57."
 - "show graphically AND discuss/explain" → graph + those 2–4 lines under it.
