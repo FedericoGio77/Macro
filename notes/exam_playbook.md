@@ -24,8 +24,12 @@ When to write a comment (decided only by the wording of the question):
 - "draw / show graphically" alone → graph with labelled points, no explanation.
 - "discuss / explain / comment / why / intuition / economic logic / adjustment process / what happens / does X hold"
   → 2–4 short lines: what shifts → why (causal chain) → result (+ what the CB does, if relevant).
-  Length: "short-to-medium", 3–4 lines, each one sentence (~20–25 words): key fact + why + number.
-  Name the concept in a few words (e.g. "supply shock") but no side paragraphs.
+  Length: 3 lines, each one sentence (~15–18 words): key fact + why + number.
+  Name the concept in 1–2 words where it fits (e.g. "supply shock"), nothing else.
+  Approved example (4.3):
+    - Higher mark-up (m ↑) lowers W/P, so uₙ rises to 7% and Yₙ falls to 2790: the PC shifts left.
+    - Supply shock: Y stays at 3000, so the gap grows to 210 and π rises from 7% to 9%.
+    - The CB raises r to 0.037: r ↑ → I ↓ → Y ↓ to 2790, so π returns to πᵉ = 2%.
   Style chosen by the user: MIXED, i.e. short English sentences with arrows only in the key chain,
   e.g. "The real appreciation (ε ↑) makes domestic goods more expensive: X ↓, IM ↑, so Y falls from 2000 to 1928.57."
 - "show graphically AND discuss/explain" → graph + those 2–4 lines under it.
