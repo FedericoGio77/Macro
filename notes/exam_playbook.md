@@ -19,6 +19,13 @@ definition of each curve, then the causal chain, then what the central bank does
 
 The graph parts want the standard picture with the points labelled by the numbers from the exercise.
 
+When to write a comment (decided only by the wording of the question):
+- "compute / find / derive / what is" → numbers only, no comment.
+- "draw / show graphically" alone → graph with labelled points, no explanation.
+- "discuss / explain / comment / why / intuition / economic logic / adjustment process / what happens / does X hold"
+  → 2–4 short lines: what shifts → why (causal chain) → result (+ what the CB does, if relevant).
+- "show graphically AND discuss/explain" → graph + those 2–4 lines under it.
+
 ## Answer format the user wants (exactly like the mock exam solutions)
 
 Go exercise by exercise, part by part, in the order of the paper: Exercise 1 a), b), c), then Exercise 2 a), b), …
