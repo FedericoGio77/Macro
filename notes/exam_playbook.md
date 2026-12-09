@@ -53,7 +53,10 @@ For each part:
 6. Trims the user approved: plug trivial pieces (X, IM/ε) straight into the equilibrium equation
    instead of separate lines; for a follow-up part on the same economy write the new IS directly
    (Y = 2·(1700 − 2000i)). Never skip: equation with numbers, collect-Y/multiplier step, results.
-7. **Keep it short (user's request, Dec 2026).** Calculations: only the necessary lines. Comments: 2–4 short lines
+7. **Exactly the graphs required, nothing extra.** Only in the parts whose question asks for a graph, and only
+   the diagrams that part needs (e.g. only IS-LM; add the money-market panel only if the part asks about money
+   supply / money market; add the PC panel only if it asks about inflation/PC). No duplicate or "bonus" figures.
+8. **Keep it short (user's request, Dec 2026).** Calculations: only the necessary lines. Comments: 2–4 short lines
    or bullets with only what matters most (what shifts, why, result). No long paragraphs, no extra theory,
    no "checks" unless asked.
 
