@@ -32,9 +32,11 @@ For each part:
    then every other variable the question asks for, each on its own line (`Y_D = … = 352`, `C = … = 256`).
    Say what you substitute ("Substitute the LM into the IS:", "To find Ms set Ms/P = Md/P with P = 1:").
 4. Answer only what the question asks, but answer all of it (if it asks for money supply, give M^s).
-5. Graph parts: draw the graph right there in that part, in the house style, then the comment paragraph
-   (adjustment / economic intuition: causal chain + money market + what the central bank does).
-6. Theory extras the solutions add when relevant (e.g. the IS solved for i with its slope and intercept when t changes).
+5. Graph parts: send the PNG (SendUserFile) **immediately after that part's calculations**, before writing the
+   next part, so the user never has to scroll up. Then the short comment.
+6. **Keep it short (user's request, Dec 2026).** Calculations: only the necessary lines. Comments: 2–4 short lines
+   or bullets with only what matters most (what shifts, why, result). No long paragraphs, no extra theory,
+   no "checks" unless asked.
 
 Write the solutions in English (exam language); talk to the user in Bulgarian.
 
