@@ -46,7 +46,7 @@ For each part:
    (e.g. "The IS equation represents all the combinations of Y and i for which the goods market is in equilibrium.").
 3. Show the full calculation: the equation with numbers, the step collecting Y, the multiplier fraction, the result,
    then every other variable the question asks for, each on its own line (`Y_D = … = 352`, `C = … = 256`).
-   Say what you substitute ("Substitute the LM into the IS:", "To find Ms set Ms/P = Md/P with P = 1:").
+   No connecting phrases ("Substitute the LM into the IS:" etc.): the math shows it. User chose the SHORT version.
 4. Answer only what the question asks, but answer all of it (if it asks for money supply, give M^s).
 5. Graph parts: send the PNG (SendUserFile) **immediately after that part's calculations**, before writing the
    next part, so the user never has to scroll up. Then the short comment.
