@@ -53,6 +53,8 @@ For each part:
 6. Trims the user approved: plug trivial pieces (X, IM/ε) straight into the equilibrium equation
    instead of separate lines; for a follow-up part on the same economy write the new IS directly
    (Y = 2·(1700 − 2000i)). Never skip: equation with numbers, collect-Y/multiplier step, results.
+   Formula first, on the SAME line as the numbers (costs no extra line, earns the method mark):
+   `Y = C + I + G + X − IM/ε = 310 + …`, `Mˢ/P = f1·Y − f2·i = 0.9·3000 − …`, `NX = X − IM/ε = …`.
 7. **Exactly the graphs required, nothing extra.** Only in the parts whose question asks for a graph, and only
    the diagrams that part needs (e.g. only IS-LM; add the money-market panel only if the part asks about money
    supply / money market; add the PC panel only if it asks about inflation/PC). No duplicate or "bonus" figures.
